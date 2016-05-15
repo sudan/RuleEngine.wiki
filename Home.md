@@ -30,3 +30,33 @@ http://localhost:5000/rules [POST request]
     }
 }
 ```
+
+```bash
+rule_id2 = Discount of 15% for brands Nokia and LG in Bangalore and Mysore over verticals mobile and tablet with a boost 1
+http://localhost:5000/rules
+{
+    "name": "Other brands",
+    "description": "Other brands",
+    "version": "0.0.1",
+    "owner": "sudan",
+    "boost": 1,
+    "discount": 15,
+    "is_active": false,
+    "properties": {
+        "brand": ["LG", "Nokia"]
+    },
+    "region_list": {
+        "countries": ["India"],
+        "states": ["Karnataka"],
+        "cities": ["Bangalore", "Mysore"],
+        "areas": [],
+        "pincodes": []
+    },
+    "category_list": {
+        "main_categories": ["Mobile & Accessories"],
+        "sub_categories": [],
+        "verticals": ["mobile", "tablet"],
+        "product_ids": []
+    }
+}
+```
