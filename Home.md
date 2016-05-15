@@ -1,5 +1,6 @@
 # Creating Some Rules
 
+```bash
 http://localhost:5000/rules [POST request]
 {
     "name": "Samsung",
@@ -27,3 +28,4 @@ http://localhost:5000/rules [POST request]
         "product_ids": []
     }
 }
+```
