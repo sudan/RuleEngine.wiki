@@ -33,7 +33,7 @@ http://localhost:5000/rules [POST request]
 
 ```bash
 rule_id2 = Discount of 15% for brands Nokia and LG in Bangalore and Mysore over verticals mobile and tablet with a boost 1
-http://localhost:5000/rules
+http://localhost:5000/rules [POST request]
 {
     "name": "Other brands",
     "description": "Other brands",
@@ -59,4 +59,31 @@ http://localhost:5000/rules
         "product_ids": []
     }
 }
+```
+
+```bash
+rule_id3 = General discount of 5% for all mobiles without any region specification with a boost of 0.
+http://localhost:5000/rules [POST request]
+{
+    "name": "General Mobile",
+    "description": "Other brands",
+    "version": "0.0.1",
+    "owner": "sudan",
+    "boost": 0,
+    "discount": 5,
+    "is_active": false,
+    "properties": {},
+    "region_list": {
+        "countries": [],
+        "states": [],
+        "cities": [],
+        "areas": [],
+        "pincodes": []
+    },
+    "category_list": {
+        "main_categories": [],
+        "sub_categories": [],
+        "verticals": ["mobile", "tablet"],
+        "product_ids": []
+    }
 ```
