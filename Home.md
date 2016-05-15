@@ -173,3 +173,26 @@ http://localhost:5000/rules [POST request]
     }
 }
 ```
+
+# Creating Some Campaigns
+
+```bash
+campaign_id1
+http://localhost:5000/campaigns [POST request]
+{
+    "rule_ids": ["rule_id1", "rule_id2", "rule_id3", "rule_id4", "rule_id6"],
+    "start_date": "2016-02-03",
+    "end_date": "2016-02-04",
+    "relationships": ["rule_id4 and rule_id6"]
+}
+Combine rule_id4 and rule_id6 to get sum of discounts
+
+campaign_id2
+http://localhost:5000/campaigns [POST request]
+{
+    "rule_ids": ["rule_id5"],
+    "start_date": "2016-02-04",
+    "end_date": "2016-02-05",
+    "relationships": []
+}
+```
