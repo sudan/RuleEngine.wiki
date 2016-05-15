@@ -196,3 +196,18 @@ http://localhost:5000/campaigns [POST request]
     "relationships": []
 }
 ```
+
+# Creating a sale and starting it
+
+```bash
+sale_id1 = 
+http://localhost:5000/sales [POST request]
+{
+    "campaign_ids": ["campaign_id1", "campaign_id2"]
+}
+```
+
+```bash
+Starting the sale
+http://localhost:5000/sales/{sale_id1}/start [POST request]
+```
