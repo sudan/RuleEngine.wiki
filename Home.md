@@ -1,7 +1,7 @@
 # Creating Some Rules
 
 ```bash
-rule_id1 = Discount of 10% for Samsung brand with white color in cities Bangalore and Trivandrum on verticals mobile and tablet with boost 1
+### rule_id1 = Discount of 10% for Samsung brand with white color in cities Bangalore and Trivandrum on verticals mobile and tablet with boost 1
 http://localhost:5000/rules [POST request]
 {
     "name": "Samsung",
@@ -32,7 +32,7 @@ http://localhost:5000/rules [POST request]
 ```
 
 ```bash
-rule_id2 = Discount of 15% for brands Nokia and LG in Bangalore and Mysore over verticals mobile and tablet with a boost 1
+### rule_id2 = Discount of 15% for brands Nokia and LG in Bangalore and Mysore over verticals mobile and tablet with a boost 1
 http://localhost:5000/rules [POST request]
 {
     "name": "Other brands",
@@ -62,7 +62,7 @@ http://localhost:5000/rules [POST request]
 ```
 
 ```bash
-rule_id3 = General discount of 5% for all mobiles without any region specification with a boost of 0.
+### rule_id3 = General discount of 5% for all mobiles without any region specification with a boost of 0.
 http://localhost:5000/rules [POST request]
 {
     "name": "General Mobile",
