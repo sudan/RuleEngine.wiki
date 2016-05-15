@@ -1,7 +1,7 @@
 # Creating Some Rules
 
 ```bash
-### rule_id1 = Discount of 10% for Samsung brand with white color in cities Bangalore and Trivandrum on verticals mobile and tablet with boost 1
+rule_id1 = Discount of 10% for Samsung brand with white color in cities Bangalore and Trivandrum on verticals mobile and tablet with boost 1
 http://localhost:5000/rules [POST request]
 {
     "name": "Samsung",
@@ -32,7 +32,7 @@ http://localhost:5000/rules [POST request]
 ```
 
 ```bash
-### rule_id2 = Discount of 15% for brands Nokia and LG in Bangalore and Mysore over verticals mobile and tablet with a boost 1
+rule_id2 = Discount of 15% for brands Nokia and LG in Bangalore and Mysore over verticals mobile and tablet with a boost 1
 http://localhost:5000/rules [POST request]
 {
     "name": "Other brands",
@@ -62,7 +62,7 @@ http://localhost:5000/rules [POST request]
 ```
 
 ```bash
-### rule_id3 = General discount of 5% for all mobiles without any region specification with a boost of 0.
+rule_id3 = General discount of 5% for all mobiles without any region specification with a boost of 0.
 http://localhost:5000/rules [POST request]
 {
     "name": "General Mobile",
@@ -86,4 +86,90 @@ http://localhost:5000/rules [POST request]
         "verticals": ["mobile", "tablet"],
         "product_ids": []
     }
+```
+
+```bash
+rule_id4 = Special discount of 12% on product id PRO1234567890 in Bangalore and Mysore with a boost 2
+http://localhost:5000/rules
+{
+    "name": "Samsung Special",
+    "description": "Samsung Special",
+    "version": "0.0.1",
+    "owner": "sudan",
+    "boost": 2,
+    "discount": 12,
+    "is_active": false,
+    "properties": {},
+    "region_list": {
+        "countries": ["India"],
+        "states": ["Karnataka"],
+        "cities": ["Bangalore", "Mysore"],
+        "areas": [],
+        "pincodes": []
+    },
+    "category_list": {
+        "main_categories": ["Mobile & Accessories"],
+        "sub_categories": [],
+        "verticals": ["mobile"],
+        "product_ids": ["PRO1234567890"]
+    }
+}
+```
+
+```bash
+rule_id5 = Discount of 17% on brands Nike and Puma in Bangalore and Hyberabad over verticals t-shirts,shoes and socks with a boost 0
+http://localhost:5000/rules [POST request]
+{
+    "name": "Clothing",
+    "description": "Clothing Brands",
+    "version": "0.0.1",
+    "owner": "sudan",
+    "boost": 0,
+    "discount": 17,
+    "is_active": false,
+    "properties": {
+        "brand": ["Nike", "Puma"]
+    },
+    "region_list": {
+        "countries": ["India"],
+        "states": ["Karnataka", "Andhra Pradesh"],
+        "cities": ["Bangalore", "Hyderabad"],
+        "areas": [],
+        "pincodes": []
+    },
+    "category_list": {
+        "main_categories": ["Clothing"],
+        "sub_categories": [],
+        "verticals": ["t-shirts", "shoes", "socks"],
+        "product_ids": []
+    }
+}
+```
+
+```bash
+rule_id6 = General discount of 5% for all products in Maharastra with a boost 0
+http://localhost:5000/rules [POST request]
+{
+    "name": "General",
+    "description": "Others",
+    "version": "0.0.1",
+    "owner": "sudan",
+    "boost": 0,
+    "discount": 5,
+    "is_active": false,
+    "properties": {},
+    "region_list": {
+        "countries": [],
+        "states": ["Maharastra"],
+        "cities": [],
+        "areas": [],
+        "pincodes": []
+    },
+    "category_list": {
+        "main_categories": [],
+        "sub_categories": [],
+        "verticals": [],
+        "product_ids": []
+    }
+}
 ```
