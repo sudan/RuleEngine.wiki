@@ -220,3 +220,256 @@ http://localhost:5000/sales [POST request]
 Starting the sale
 http://localhost:5000/sales/{sale_id1}/start [POST request]
 ```
+
+# Lets try out examples
+
+```bash
+http://localhost/discount [POST request]
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "",
+        "product_id": ""
+    },
+    "properties": {}
+}
+
+Discount : 0.0
+
+{
+    "region": {
+        "country": "India",
+        "state": "",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "",
+        "product_id": ""
+    },
+    "properties": {}
+}
+
+Discount : 0.0
+
+{
+    "region": {
+        "country": "India",
+        "state": "Karnataka",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "",
+        "product_id": ""
+    },
+    "properties": {}
+}
+
+Discount : 0.0
+
+{
+    "region": {
+        "country": "India",
+        "state": "Kerala",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "",
+        "product_id": ""
+    },
+    "properties": {}
+}
+
+Discount : 0.0
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "mobile",
+        "product_id": ""
+    },
+    "properties": {}
+}
+
+Discount : 5.0
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "mobile",
+        "product_id": ""
+    },
+    "properties": {"brand": "Samsung"}
+}
+
+Discount : 5.0
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "Bangalore",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "mobile",
+        "product_id": ""
+    },
+    "properties": {"brand": "Samsung"}
+}
+
+Discount : 10
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "Bangalore",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "tablet",
+        "product_id": ""
+    },
+    "properties": {"brand": "Samsung"}
+}
+
+Discount : 10
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "Bangalore",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "mobile",
+        "product_id": "PRO1234567890"
+    },
+    "properties": {"brand": "Samsung"}
+}
+
+Discount : 12
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "Bangalore",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "mobile",
+        "product_id": "PRO1234567890"
+    },
+    "properties": {}
+}
+
+Discount : 12
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "Bangalore",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "shoes",
+        "product_id": ""
+    },
+    "properties": {}
+}
+
+Discount : 17
+
+{
+    "region": {
+        "country": "",
+        "state": "",
+        "city": "Bangalore",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "mobile",
+        "product_id": ""
+    },
+    "properties": {"brand": "LG"}
+}
+
+Discount : 15
+
+{
+    "region": {
+        "country": "",
+        "state": "Maharastra",
+        "city": "",
+        "area": "",
+        "pincode": ""
+    },
+    "category": {
+        "main_category": "",
+        "sub_category": "",
+        "vertical": "",
+        "product_id": "PRO1234567890"
+    },
+    "properties": {}
+}
+
+Discount : 17
+```
