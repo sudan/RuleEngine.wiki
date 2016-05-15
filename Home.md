@@ -243,6 +243,7 @@ http://localhost/discount [POST request]
     "properties": {}
 }
 
+region, category and properties are empty. So discount is 0
 Discount : 0.0
 
 {
@@ -262,6 +263,7 @@ Discount : 0.0
     "properties": {}
 }
 
+No generic rule applied for country:India . So discount is 0
 Discount : 0.0
 
 {
@@ -281,6 +283,7 @@ Discount : 0.0
     "properties": {}
 }
 
+No generic rule applied for state: Karnataka. So discount is 0
 Discount : 0.0
 
 {
@@ -300,6 +303,7 @@ Discount : 0.0
     "properties": {}
 }
 
+No generic rule applied for state: Kerala. So discount is 0
 Discount : 0.0
 
 {
@@ -319,6 +323,7 @@ Discount : 0.0
     "properties": {}
 }
 
+Generic rule is applied for vertical mobile in rule_id3. So discount is 5
 Discount : 5.0
 
 {
@@ -338,6 +343,7 @@ Discount : 5.0
     "properties": {"brand": "Samsung"}
 }
 
+Generic rule is applied for vertical mobile in rule_id3 and no rule applied specific to brand Samsung.(with region is included in rule_id1 but cannot be used here since region filter is empty here). So discount is 5
 Discount : 5.0
 
 {
@@ -357,6 +363,7 @@ Discount : 5.0
     "properties": {"brand": "Samsung"}
 }
 
+Filter matches rule_id1 giving discount 10
 Discount : 10
 
 {
@@ -376,6 +383,7 @@ Discount : 10
     "properties": {"brand": "Samsung"}
 }
 
+Filter matches rule_id1 giving discount 10
 Discount : 10
 
 {
@@ -395,6 +403,7 @@ Discount : 10
     "properties": {"brand": "Samsung"}
 }
 
+Filter matches rule_id4 giving discount 12. Brand is excluded when product id is mentioned specifically.
 Discount : 12
 
 {
@@ -414,6 +423,7 @@ Discount : 12
     "properties": {}
 }
 
+Filter matches rule_id4 giving discount 12.
 Discount : 12
 
 {
@@ -433,6 +443,7 @@ Discount : 12
     "properties": {}
 }
 
+Matches rule_id5
 Discount : 17
 
 {
@@ -452,6 +463,7 @@ Discount : 17
     "properties": {"brand": "LG"}
 }
 
+Matches rule_id2
 Discount : 15
 
 {
@@ -471,5 +483,6 @@ Discount : 15
     "properties": {}
 }
 
+Matches rule_id4(12) and rule_id6(5) and they have a composition rule defined in campaign_id1 giving discount of 12+5 = 17
 Discount : 17
 ```
