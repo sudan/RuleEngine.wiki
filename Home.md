@@ -1,7 +1,7 @@
 # Prerequisites
 
 ```bash
-1. Installation of Scala, SBT (Simple Build Tool), Redis and MongoDB
+1. Installation of Scala, SBT build tool, Redis and MongoDB
 2. Copy config.properties.dist to config.properties and update the config for redis, mongodb and app
 3. sbt compile (To compile the project)
 4. sbt run (Port to be configured to 5000 for following examples)
