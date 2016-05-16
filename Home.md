@@ -95,6 +95,7 @@ http://localhost:5000/rules [POST request]
         "verticals": ["mobile", "tablet"],
         "product_ids": []
     }
+}
 ```
 
 ```bash
